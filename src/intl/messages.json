@@ -4,6 +4,8 @@
   "page.default": "Home",
   "page.login": "Login",
   "page.secret": "Secret Page",
+  "page.artifactDetails": "Artifact details",
+  "page.artifacts": "Artifacts",
   "signIn": "Sign In",
   "signOut": "Sign Out"
 }

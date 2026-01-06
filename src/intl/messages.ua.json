@@ -4,6 +4,8 @@
   "page.default": "Головна",
   "page.login": "Логiн",
   "page.secret": "Секретна Сторiнка",
+  "page.artifactDetails": "Деталi артефакту",
+  "page.artifacts": "Деталi артефактів",
   "signIn": "Увiйти",
   "signOut": "Вийти"
 }
